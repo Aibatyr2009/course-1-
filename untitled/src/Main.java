@@ -1,6 +1,13 @@
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-System.out.println("hello chel");
-System.out.println("im g");
-}
+        Scanner list=new Scanner(System.in);
+        int n= list.nextInt();
+        int[] arr= new int[n];
+        for(int i =0;i<arr.length;i++){
+            System.out.println();
+        }
+
+
+    }
 }
